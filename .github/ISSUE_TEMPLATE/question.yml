@@ -1,0 +1,23 @@
+name: Ask a question
+description: Get help with a viewer feature or project format.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing issues](https://github.com/jfk-solutions/PlcProjectViewer/issues?q=is%3Aissue) before posting.
+        **This report is public.** Use fictional examples. Leave out project files, proprietary logic, credentials, licence keys and plant or customer details. Redact screenshots and messages.
+  - type: textarea
+    id: details
+    attributes:
+      label: "Question"
+      description: "What are you trying to do and where do you need help?"
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Context"
+      description: "Include relevant file extensions, software versions and anything you have tried."
+    validations:
+      required: false
