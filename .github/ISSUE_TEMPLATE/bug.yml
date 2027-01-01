@@ -1,0 +1,44 @@
+name: Report a bug
+description: Tell us what went wrong and how to reproduce it.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing issues](https://github.com/jfk-solutions/PlcProjectViewer/issues?q=is%3Aissue) before posting.
+        **This report is public.** Use fictional examples. Leave out project files, proprietary logic, credentials, licence keys and plant or customer details. Redact screenshots and messages.
+  - type: textarea
+    id: details
+    attributes:
+      label: "Steps to reproduce"
+      description: "Start with how you opened the project. Include the actions that trigger the problem."
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Expected result"
+      description: "What did you expect to see?"
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "Actual result"
+      description: "What happened instead? Include any redacted error message."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Viewer and browser"
+      description: "Viewer version if known, browser version and operating system."
+    validations:
+      required: false
+  - type: textarea
+    id: format
+    attributes:
+      label: "Project format"
+      description: "File extension and engineering software version, if relevant."
+    validations:
+      required: false
