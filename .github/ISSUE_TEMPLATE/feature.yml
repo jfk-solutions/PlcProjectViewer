@@ -1,0 +1,30 @@
+name: Request a feature
+description: Suggest a new capability or file format.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing issues](https://github.com/jfk-solutions/PlcProjectViewer/issues?q=is%3Aissue) before posting.
+        **This report is public.** Use fictional examples. Leave out project files, proprietary logic, credentials, licence keys and plant or customer details. Redact screenshots and messages.
+  - type: textarea
+    id: details
+    attributes:
+      label: "What are you trying to do?"
+      description: "Describe the task and what makes it difficult today."
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Suggested improvement"
+      description: "How would you like the viewer to help?"
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "Example"
+      description: "Include the engineering system and file extension if relevant."
+    validations:
+      required: false
